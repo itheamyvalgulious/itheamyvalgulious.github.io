@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dewei Kong (孔德玮)</title>
+<style>
+  :root { --fg:#1a1a1a; --muted:#555; --accent:#1f4e79; --line:#d9e2ec; --bg:#fbfcfd; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,"Noto Sans SC",sans-serif; color:var(--fg); background:var(--bg); line-height:1.65; }
+  .wrap { max-width:880px; margin:0 auto; padding:48px 24px 64px; }
+  header { border-bottom:2px solid var(--accent); padding-bottom:18px; margin-bottom:28px; }
+  h1 { margin:0; font-size:2.1rem; color:var(--accent); letter-spacing:.3px; }
+  .sub { color:var(--muted); margin-top:4px; font-size:1.02rem; }
+  .links a { color:var(--accent); text-decoration:none; margin-right:16px; white-space:nowrap; }
+  .links a:hover { text-decoration:underline; }
+  .links { margin-top:10px; font-size:.95rem; }
+  h2 { color:var(--accent); font-size:1.15rem; margin:30px 0 10px; border-bottom:1px solid var(--line); padding-bottom:5px; text-transform:uppercase; letter-spacing:.5px; }
+  .item { margin:0 0 14px; }
+  .item b { font-size:1rem; }
+  .item .meta { color:var(--muted); font-size:.9rem; }
+  a.repo { color:var(--accent); text-decoration:none; }
+  a.repo:hover { text-decoration:underline; }
+  .tag { display:inline-block; font-size:.78rem; color:var(--accent); background:#eef4fa; border-radius:4px; padding:1px 7px; margin-left:6px; vertical-align:1px; }
+  footer { margin-top:36px; color:var(--muted); font-size:.85rem; border-top:1px solid var(--line); padding-top:14px; }
+  ul { padding-left:20px; margin:6px 0; }
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <h1>Dewei Kong · 孔德玮</h1>
+  <div class="sub">Undergraduate at Shanghai Jiao Tong University · Mathematics & Applied Mathematics + Artificial Intelligence</div>
+  <div class="links">
+    <a href="mailto:fireinice@sjtu.edu.cn">fireinice@sjtu.edu.cn</a>
+    <a href="https://github.com/itheamyvalgulious">GitHub</a>
+    <a href="cv/beneficial-ai-research-engineer.pdf">CV (Research Engineer)</a>
+    <a href="https://vladilena.pages.dev">Notes</a>
+  </div>
+</header>
+
+<p>I am an undergraduate student in the School of Mathematical Sciences at Shanghai Jiao Tong University, pursuing a major in Mathematics and Applied Mathematics (Strong Foundation Program) with a dual degree in Artificial Intelligence. My interests include AI agents, reinforcement learning theory, neural operators, generative models, and formal verification / automated theorem proving.</p>
+
+<h2>Selected Projects</h2>
+<div class="item">
+  <b>GRPO Convergence Dynamics</b> <span class="tag">RL Theory</span><br>
+  <span class="meta">Independent theory project · 2026 · <a class="repo" href="https://github.com/itheamyvalgulious/grpo-convergence-dynamics">code</a></span><br>
+  Theoretical analysis showing per-prompt standard-deviation normalization in GRPO can yield an indefinite drift form and anti-learning on open sets, with exact rational counterexamples and reproducible verification scripts.
+</div>
+<div class="item">
+  <b>ImageRepair</b> <span class="tag">Generative Vision</span><br>
+  <span class="meta">PyTorch benchmark · 2026 · <a class="repo" href="https://github.com/itheamyvalgulious/ImageRepair">code</a></span><br>
+  A 3×3 orthogonal benchmark for CelebA-HQ face inpainting spanning diffusion/flow backbones and training-free, RL, and adversarial post-training paradigms.
+</div>
+<div class="item">
+  <b>Gomoku-RL</b> <span class="tag">RL / Games</span><br>
+  <span class="meta">Python / PyTorch · 2026 · <a class="repo" href="https://github.com/itheamyvalgulious/gomoku-rl">code</a></span><br>
+  Four-stage reinforcement learning pipeline reaching 0.8848 course-distribution mean with a single-forward, zero-search policy.
+</div>
+<div class="item">
+  <b>SJTU-Skipper</b> <span class="tag">AI Agents</span><br>
+  <span class="meta">Python / FastAPI + Vue3 / TypeScript · 2026 · <a class="repo" href="https://github.com/itheamyvalgulious/SJTU-Skipper">code</a></span><br>
+  Plugin-based multimodal course agent platform turning lectures into structured notes; co-creator and core developer.
+</div>
+<div class="item">
+  <b>HowMuchOfTheWorldCanYouTurnYourBackOn</b> <span class="tag">Game Development</span><br>
+  <span class="meta">Godot 4 / GDScript · 2026 · <a class="repo" href="https://github.com/itheamyvalgulious/HowMuchOfTheWorldCanYouTurnYourBackOn">code</a></span><br>
+  A cyberpunk first-person melee game built for the 2026 game jam with vision-driven parry mechanics, deterministic combat prediction, and a four-platform release.
+</div>
+<div class="item">
+  <b>ghostdesk & OpenCode Plugins</b> <span class="tag">Agent Infrastructure</span><br>
+  <span class="meta">TypeScript / Python · 2026 · <a class="repo" href="https://github.com/itheamyvalgulious/ghostdesk">ghostdesk</a> · <a class="repo" href="https://github.com/itheamyvalgulious/opencode-goal-plugin">opencode-goal-plugin</a> · <a class="repo" href="https://github.com/itheamyvalgulious/opencode-preview">opencode-preview</a></span><br>
+  Computer-use sandbox and developer tools for AI agents: containerized GUI/browser control, persistent goal verification, and terminal preview/editing.
+</div>
+
+<h2>Honors</h2>
+<ul>
+  <li>NOI 2024 Bronze Medal; NOI Winter Camp 2024 Silver Medal</li>
+  <li>NOIP 2023 First Prize (Shandong); CSP-J/S 2023 Advanced First Prize</li>
+  <li>ICPC 46th Asia Regional Contest (Jinan) — 46th place</li>
+  <li>2025 Chinese High School Mathematics League (Preliminary) — Second Prize</li>
+  <li>SJTU Mathematical Modeling Contest 2026 — Second Prize</li>
+</ul>
+
+<footer>
+  © 2026 Dewei Kong · <a href="https://github.com/itheamyvalgulious">GitHub</a>
+</footer>
+</div>
+</body>
+</html>
