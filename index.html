@@ -4,188 +4,139 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>孔德玮 Dewei Kong</title>
-<meta name="description" content="Dewei Kong (孔德玮) — Undergraduate at Shanghai Jiao Tong University, Mathematics & Applied Mathematics + Artificial Intelligence. RL theory, AI agents, neural operators, game dev.">
-<style>
-  :root{
-    --bg:#f7f8fb; --card:#ffffff; --fg:#16181d; --muted:#5d6470;
-    --accent:#2452a4; --accent-soft:#e8eefb; --line:#e5e8f0;
-    --shadow:0 1px 2px rgba(16,24,40,.04),0 8px 24px rgba(16,24,40,.06);
-    --radius:14px;
-  }
-  @media (prefers-color-scheme: dark){
-    :root{
-      --bg:#0f1115; --card:#171a22; --fg:#e8eaf0; --muted:#9aa3b2;
-      --accent:#8fb3ff; --accent-soft:#1b2440; --line:#262a35;
-      --shadow:0 1px 2px rgba(0,0,0,.4),0 8px 24px rgba(0,0,0,.35);
-    }
-  }
-  *{box-sizing:border-box}
-  html{scroll-behavior:smooth}
-  body{margin:0;background:var(--bg);color:var(--fg);
-    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans CJK SC","PingFang SC",sans-serif;
-    line-height:1.65; -webkit-font-smoothing:antialiased;}
-  a{color:var(--accent);text-decoration:none}
-  a:hover{text-decoration:underline}
-  .wrap{max-width:980px;margin:0 auto;padding:28px 20px 60px}
-
-  /* hero */
-  .hero{position:relative;overflow:hidden;border-radius:var(--radius);
-    background:linear-gradient(135deg,#274b8f 0%,#3b6fd4 55%,#6aa2e4 100%);
-    color:#fff;padding:38px 34px 30px;box-shadow:var(--shadow);}
-  .hero::after{content:"";position:absolute;right:-90px;top:-90px;width:260px;height:260px;
-    background:rgba(255,255,255,.14);border-radius:50%;}
-  .hero h1{margin:0;font-size:2.1rem;letter-spacing:.5px}
-  .hero h1 .en{font-weight:400;opacity:.85;font-size:1.25rem;margin-left:10px}
-  .hero p{margin:8px 0 0;opacity:.92;max-width:640px}
-  .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px;position:relative;z-index:1}
-  .chip{display:inline-flex;align-items:center;gap:6px;background:rgba(255,255,255,.16);
-    border:1px solid rgba(255,255,255,.28);color:#fff;border-radius:999px;
-    padding:5px 12px;font-size:.86rem}
-  .chip:hover{background:rgba(255,255,255,.26);text-decoration:none}
-
-  section{margin-top:34px}
-  h2{font-size:1.12rem;margin:0 0 14px;display:flex;align-items:center;gap:10px}
-  h2::before{content:"";width:18px;height:4px;border-radius:2px;background:var(--accent);display:inline-block}
-  .card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
-    padding:20px 22px;box-shadow:var(--shadow)}
-  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px}
-  .proj{padding:18px 20px;display:flex;flex-direction:column;gap:8px;transition:transform .15s ease, box-shadow .15s ease}
-  .proj:hover{transform:translateY(-2px);box-shadow:0 1px 2px rgba(16,24,40,.05),0 12px 28px rgba(16,24,40,.10)}
-  .proj h3{margin:0;font-size:.98rem}
-  .proj .meta{color:var(--muted);font-size:.82rem}
-  .proj p{margin:0;font-size:.9rem;color:var(--fg);opacity:.88}
-  .tags{display:flex;flex-wrap:wrap;gap:6px}
-  .tag{font-size:.75rem;color:var(--accent);background:var(--accent-soft);
-    border-radius:999px;padding:2px 9px}
-  .proj a{font-size:.85rem}
-
-  ul.clean{list-style:none;margin:0;padding:0;display:grid;gap:8px}
-  ul.clean li{display:flex;gap:10px;align-items:flex-start;font-size:.92rem}
-  ul.clean li b{flex:0 0 auto;color:var(--accent);font-weight:600;min-width:64px}
-
-  .cv-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:10px}
-  .cv{display:flex;justify-content:space-between;align-items:center;gap:10px;
-    background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 16px}
-  .cv span{font-size:.9rem}
-  .cv .dl{font-size:.82rem;border:1px solid var(--accent);border-radius:999px;padding:3px 12px;white-space:nowrap}
-  .cv .dl:hover{background:var(--accent);color:#fff;text-decoration:none}
-
-  footer{margin-top:44px;color:var(--muted);font-size:.84rem;text-align:center}
-</style>
+<meta name="description" content="孔德玮（Dewei Kong）— 上海交通大学数学与应用数学（强基计划）+ 人工智能双学位本科生。强化学习理论、AI Agent、神经算子与游戏开发。">
+<link rel="stylesheet" href="home.css">
 </head>
 <body>
-<div class="wrap">
+<div class="paper" aria-hidden="true"></div>
+<div class="shell">
+
+  <header class="site">
+    <a class="brand" href="index.html">
+      <span class="mark">孔</span>
+      <span>
+        <span class="name">孔德玮 Dewei Kong</span><br>
+        <span class="tag">数学 + AI · 强化学习 · Agent · 游戏</span>
+      </span>
+    </a>
+    <nav class="site">
+      <a href="#about">关于</a>
+      <a href="#projects">项目</a>
+      <a href="#honors">获奖</a>
+      <a href="#cvs">简历</a>
+      <a href="https://github.com/itheamyvalgulious">GitHub</a>
+      <a class="lang" href="en.html">EN</a>
+    </nav>
+  </header>
 
   <div class="hero">
     <h1>孔德玮<span class="en">Dewei Kong</span></h1>
-    <p>上海交通大学 · 数学科学学院｜数学与应用数学（强基计划）+ 人工智能（双学位）｜本科 2025–2029<br>
-    Interests: reinforcement learning theory · AI agents · neural operators · generative models · game development</p>
+    <p class="lead">上海交通大学 · 数学科学学院｜数学与应用数学（强基计划）+ 人工智能（双学位）｜本科 2025–2029</p>
+    <div class="metrics">
+      <span class="metric">GPA <b>4.044 / 4.30</b></span>
+      <span class="metric">专业排名 <b>前 5%</b></span>
+      <span class="metric"><b>CMC 2026</b> 上海赛区一等奖</span>
+      <span class="metric"><b>NOI 2024</b> 铜牌 · 冬令营银牌</span>
+    </div>
     <div class="chips">
-      <a class="chip" href="mailto:fireinice@sjtu.edu.cn">✉️ fireinice@sjtu.edu.cn</a>
-      <a class="chip" href="https://github.com/itheamyvalgulious">GitHub</a>
-      <a class="chip" href="https://vladilena.pages.dev">Notes</a>
-      <a class="chip" href="cv/beneficial-ai-research-engineer.pdf">CV (EN)</a>
+      <a href="mailto:fireinice@sjtu.edu.cn">✉️ fireinice@sjtu.edu.cn</a>
+      <a href="https://github.com/itheamyvalgulious">GitHub</a>
+      <a href="https://vladilena.pages.dev">Notes</a>
+      <a href="cv/beneficial-ai-research-engineer.pdf">CV (EN)</a>
     </div>
   </div>
 
-  <section>
-    <h2>关于我 / About</h2>
+  <section id="about">
+    <h2 class="sec">关于我</h2>
     <div class="card">
-      <p style="margin:0">大一结束 GPA 4.044/4.30、专业排名前 5%。做 AI 系统与游戏：从 GRPO 收敛性理论、神经算子加速 CFD，到 Godot 游戏与 AI 美术/Agent 管线；NOI 2024 铜牌、冬令营银牌，2026 全国大学生数学竞赛上海赛区一等奖（数学 A 类）。</p>
+      <p style="margin:0">大二在读，数学强基 + AI 双学位，GPA 4.044/4.30、专业排名前 5%。做 AI 系统与游戏：从 GRPO 收敛性理论、神经算子加速 CFD，到 Godot 游戏与 AI 美术/Agent 管线；NOI 2024 铜牌、冬令营银牌，第十八届全国大学生数学竞赛上海赛区一等奖（数学 A 类）。</p>
     </div>
   </section>
 
-  <section>
-    <h2>项目 / Selected Projects</h2>
-    <div class="grid">
-      <div class="card proj">
+  <section id="projects">
+    <h2 class="sec">项目</h2>
+    <p class="sub">按方向选出的代表性项目；更多仓库见 GitHub。</p>
+    <div class="cards">
+      <div class="card">
         <h3>GRPO Convergence Dynamics</h3>
-        <div class="meta">Independent theory · 2026</div>
-        <p>证明 GRPO 组归一化会让更新方向与真实梯度夹角超过 90°；精确有理反例、收敛率与安全锥判据 + Qwen 小模型实验验证。</p>
-        <div class="tags"><span class="tag">RL Theory</span><span class="tag">PyTorch</span><span class="tag">Math</span></div>
-        <a href="https://github.com/itheamyvalgulious/grpo-convergence-dynamics">code →</a>
+        <div class="meta">独立理论研究 · 2026</div>
+        <p>证明 GRPO 组归一化会让更新方向与真实梯度夹角超过 90°，给出精确有理反例、边界动力学、收敛率与安全锥判据，并在 Qwen 小模型上实验验证。</p>
+        <div class="tags"><span class="tag o">RL 理论</span><span class="tag">PyTorch</span><span class="tag">数学</span></div>
+        <a class="more" href="https://github.com/itheamyvalgulious/grpo-convergence-dynamics">代码 →</a>
       </div>
-
-      <div class="card proj">
-        <h3>How Much of the World Can You Turn Your Back On</h3>
-        <div class="meta">Godot 4 cyberpunk FPS · 6-person team · 2026</div>
-        <p>视野驱动完美格挡 + 真物理刀剑格挡 + 120 tick/2s 确定性战斗前瞻；10 关 6 类敌人；性能优化 54ms→18ms；四平台发行。</p>
-        <div class="tags"><span class="tag">Game Dev</span><span class="tag">Godot</span><span class="tag">Shaders</span></div>
-        <a href="https://github.com/itheamyvalgulious/HowMuchOfTheWorldCanYouTurnYourBackOn">repo →</a>
+      <div class="card">
+        <h3>《你能背对多少世界？》(TURN)</h3>
+        <div class="meta">Godot 4 赛博朋克第一人称近战游戏 · 6 人团队 · 2026</div>
+        <p>视野驱动完美格挡 + 真物理刀剑格挡 + 120 tick/2s 确定性战斗前瞻；10 关 6 类敌人；性能 p50 54ms→18ms；四平台发行。</p>
+        <div class="tags"><span class="tag o">游戏开发</span><span class="tag">Godot</span><span class="tag">着色器</span></div>
+        <a class="more" href="https://github.com/itheamyvalgulious/HowMuchOfTheWorldCanYouTurnYourBackOn">仓库 →</a>
       </div>
-
-      <div class="card proj">
+      <div class="card">
         <h3>SJTU-Skipper</h3>
-        <div class="meta">Multi-agent classroom notes · 6-person team · 2026</div>
-        <p>插件化多模态 Agent 系统：STT/VLM/多角色 LLM 编排、并发调度与原子提交、划词问答、NoteBench 评测。</p>
-        <div class="tags"><span class="tag">AI Agents</span><span class="tag">FastAPI</span><span class="tag">Vue3</span></div>
-        <a href="https://github.com/itheamyvalgulious/SJTU-Skipper">repo →</a>
+        <div class="meta">多模态 Agent 课堂笔记系统 · 6 人团队 · 2026</div>
+        <p>插件化多模态 Agent：STT/VLM/多角色 LLM 编排、SchedulerEngine 并发与原子提交、划词问答、NoteBench 评测。</p>
+        <div class="tags"><span class="tag">AI Agent</span><span class="tag">FastAPI</span><span class="tag">Vue3</span></div>
+        <a class="more" href="https://github.com/itheamyvalgulious/SJTU-Skipper">仓库 →</a>
       </div>
-
-      <div class="card proj">
+      <div class="card">
         <h3>gomoku-rl</h3>
-        <div class="meta">RL pipeline · 2026</div>
+        <div class="meta">强化学习训练管线 · 2026</div>
         <p>监督冷启动 → Gumbel AlphaZero 自对弈 → DAgger → 配对 GRPO；课程均值 0.8848（+15.05pp），含 fp16 NaN 排障与统计检验。</p>
-        <div class="tags"><span class="tag">RL</span><span class="tag">AlphaZero</span><span class="tag">GRPO</span></div>
-        <a href="https://github.com/itheamyvalgulious/gomoku-rl">code →</a>
+        <div class="tags"><span class="tag o">强化学习</span><span class="tag">AlphaZero</span><span class="tag">GRPO</span></div>
+        <a class="more" href="https://github.com/itheamyvalgulious/gomoku-rl">代码 →</a>
       </div>
-
-      <div class="card proj">
+      <div class="card">
         <h3>artist2d</h3>
-        <div class="meta">AI pixel-art pipeline · 2026</div>
-        <p>3D 木偶真值 → 整表重绘 → 确定性像素后处理；交付 788 张 PNG、角色 5×8 帧、25 tile 环境与整船场景；多模态 Agent 全量验收。</p>
-        <div class="tags"><span class="tag">Generative</span><span class="tag">Art Pipeline</span><span class="tag">Godot</span></div>
-        <a href="https://github.com/itheamyvalgulious/artist2d">repo →</a>
+        <div class="meta">AI 像素美术资产管线 · 2026</div>
+        <p>3D 木偶真值 → 整表重绘 → 确定性像素后处理；交付 788 张 PNG、5 动作×8 帧角色、25 tile 环境与整船场景；多模态 Agent 全量验收。</p>
+        <div class="tags"><span class="tag">生成式管线</span><span class="tag">技术美术</span><span class="tag">Godot</span></div>
+        <a class="more" href="https://github.com/itheamyvalgulious/artist2d">仓库 →</a>
       </div>
-
-      <div class="card proj">
+      <div class="card">
         <h3>ImageRepair</h3>
-        <div class="meta">Generative vision benchmark · 2026</div>
+        <div class="meta">生成式视觉后训练基准 · 2026</div>
         <p>CelebA-HQ 人脸修复统一基准：3 骨干 × 3 范式（免训练 / Flow-GRPO 后训练 / ArcFace-GAN），5 掩码 × 5 指标。</p>
-        <div class="tags"><span class="tag">Diffusion</span><span class="tag">Flow-GRPO</span><span class="tag">Benchmark</span></div>
-        <a href="https://github.com/itheamyvalgulious/ImageRepair">code →</a>
+        <div class="tags"><span class="tag">扩散模型</span><span class="tag">Flow-GRPO</span><span class="tag">基准</span></div>
+        <a class="more" href="https://github.com/itheamyvalgulious/ImageRepair">代码 →</a>
       </div>
     </div>
   </section>
 
-  <section>
-    <h2>竞赛与获奖 / Honors</h2>
-    <div class="card">
-      <ul class="clean">
-        <li><b>CMC 2026</b><span>第十八届全国大学生数学竞赛（CMC 2026）上海赛区一等奖（数学 A 类，证书编号 CMS（沪）2026C00034）</span></li>
-        <li><b>NOI 2024</b><span>全国青少年信息学奥林匹克竞赛铜牌；NOI 2024 冬令营（WC）银牌</span></li>
-        <li><b>CSP 2023</b><span>CSP-J/S 2023 提高级第二轮壹等（400 分，全国 rank 1）；NOIP 2023 山东赛区一等奖</span></li>
-        <li><b>ICPC</b><span>ICPC 亚洲区域赛（济南站）第 46 名；2026 上海交大数学建模校内赛二等奖</span></li>
-        <li><b>RoboMaster</b><span>2026 区域赛 / 全国赛参赛证明（反导功能核心开发）</span></li>
-      </ul>
+  <section id="honors">
+    <h2 class="sec">竞赛与获奖</h2>
+    <div class="honors">
+      <div class="row"><div class="year">2026</div><div class="txt"><b>第十八届全国大学生数学竞赛（CMC 2026）上海赛区一等奖</b>（数学 A 类，证书编号 CMS（沪）2026C00034）</div></div>
+      <div class="row"><div class="year">2024</div><div class="txt">NOI 2024 全国青少年信息学奥林匹克竞赛 <b>铜牌</b>；NOI 2024 冬令营（WC）<b>银牌</b></div></div>
+      <div class="row"><div class="year">2023</div><div class="txt">CSP-J/S 2023 提高级第二轮 <b>壹等</b>（400 分，全国 rank 1）；NOIP 2023 山东赛区 <b>一等奖</b></div></div>
+      <div class="row"><div class="year">2021</div><div class="txt">ICPC 亚洲区域赛（济南站）第 46 名</div></div>
+      <div class="row"><div class="year">2026</div><div class="txt">上海交通大学数学建模校内赛 <b>二等奖</b>；RoboMaster 2026 区域赛 / 全国赛参赛证明（反导功能核心开发）</div></div>
     </div>
   </section>
 
-  <section>
-    <h2>技能 / Skills</h2>
-    <div class="card">
-      <div class="tags" style="font-size:.85rem">
-        <span class="tag">Python</span><span class="tag">C++</span><span class="tag">TypeScript</span>
-        <span class="tag">PyTorch</span><span class="tag">RL / GRPO / AlphaZero</span>
-        <span class="tag">LLM Agents</span><span class="tag">Neural Operators</span>
-        <span class="tag">Godot / GDScript / GLSL</span><span class="tag">FastAPI</span><span class="tag">Linux</span>
-      </div>
+  <section id="skills">
+    <h2 class="sec">技能</h2>
+    <div class="skills">
+      <span class="skill">Python</span><span class="skill">C++</span><span class="skill">TypeScript</span>
+      <span class="skill">PyTorch</span><span class="skill">RL / GRPO / AlphaZero</span>
+      <span class="skill">LLM Agents</span><span class="skill">Neural Operators</span>
+      <span class="skill">Godot / GDScript / GLSL</span><span class="skill">FastAPI</span><span class="skill">Linux</span>
     </div>
   </section>
 
-  <section>
-    <h2>定向简历 / Tailored CVs</h2>
-    <div class="cv-list">
-      <div class="cv"><span>网易 · AI 游戏内容生成与玩法开发</span><a class="dl" href="cv/netease-ai-game-content.pdf">PDF</a></div>
-      <div class="cv"><span>明汯 · 量化研究实习</span><a class="dl" href="cv/minghong-quant-research.pdf">PDF</a></div>
-      <div class="cv"><span>非夕 Flexiv · 全身控制强化学习</span><a class="dl" href="cv/flexiv-rl-control.pdf">PDF</a></div>
-      <div class="cv"><span>字节 Seed · 大模型强化学习</span><a class="dl" href="cv/bytedance-seed-llm-rl.pdf">PDF</a></div>
-      <div class="cv"><span>TapTap · AI 游戏开发</span><a class="dl" href="cv/taptap-ai-game-dev.pdf">PDF</a></div>
-      <div class="cv"><span>Beneficial AI Foundation · Research Engineer (EN)</span><a class="dl" href="cv/beneficial-ai-research-engineer.pdf">PDF</a></div>
+  <section id="cvs">
+    <h2 class="sec">定向简历</h2>
+    <p class="sub">按岗位生成的简历 PDF（1 页）；点右侧按钮下载。</p>
+    <div class="cvs">
+      <div class="cv"><span><span class="t">网易 · AI 游戏内容生成与玩法开发</span><br><span class="s">中文 · 1 页</span></span><a class="dl" href="cv/netease-ai-game-content.pdf">下载</a></div>
+      <div class="cv"><span><span class="t">明汯 · 量化研究实习</span><br><span class="s">中文 · 1 页</span></span><a class="dl" href="cv/minghong-quant-research.pdf">下载</a></div>
+      <div class="cv"><span><span class="t">非夕 Flexiv · 全身控制强化学习</span><br><span class="s">中文 · 1 页</span></span><a class="dl" href="cv/flexiv-rl-control.pdf">下载</a></div>
+      <div class="cv"><span><span class="t">字节 Seed · 大模型强化学习</span><br><span class="s">中文 · 1 页</span></span><a class="dl" href="cv/bytedance-seed-llm-rl.pdf">下载</a></div>
+      <div class="cv"><span><span class="t">TapTap · AI 游戏开发</span><br><span class="s">中文 · 1 页</span></span><a class="dl" href="cv/taptap-ai-game-dev.pdf">下载</a></div>
+      <div class="cv"><span><span class="t">Beneficial AI Foundation · Research Engineer</span><br><span class="s">English · 1 page</span></span><a class="dl" href="cv/beneficial-ai-research-engineer.pdf">Download</a></div>
     </div>
   </section>
 
-  <footer>© 2026 Dewei Kong · <a href="https://github.com/itheamyvalgulious">github.com/itheamyvalgulious</a></footer>
+  <footer>© 2026 孔德玮 Dewei Kong · <a href="https://github.com/itheamyvalgulious">github.com/itheamyvalgulious</a> · <a href="en.html">English version</a></footer>
 </div>
 </body>
 </html>

@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dewei Kong (孔德玮)</title>
+<meta name="description" content="Dewei Kong — undergraduate at Shanghai Jiao Tong University, Mathematics & Applied Mathematics + Artificial Intelligence. RL theory, AI agents, neural operators and game development.">
+<link rel="stylesheet" href="home.css">
+</head>
+<body>
+<div class="paper" aria-hidden="true"></div>
+<div class="shell">
+
+  <header class="site">
+    <a class="brand" href="en.html">
+      <span class="mark">DK</span>
+      <span>
+        <span class="name">Dewei Kong 孔德玮</span><br>
+        <span class="tag">Math + AI · Reinforcement Learning · Agents · Games</span>
+      </span>
+    </a>
+    <nav class="site">
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#honors">Honors</a>
+      <a href="#cvs">CVs</a>
+      <a href="https://github.com/itheamyvalgulious">GitHub</a>
+      <a class="lang" href="index.html">中文</a>
+    </nav>
+  </header>
+
+  <div class="hero">
+    <h1>Dewei Kong<span class="en">孔德玮</span></h1>
+    <p class="lead">Shanghai Jiao Tong University · Mathematics and Applied Mathematics (Strong Foundation Program) + Artificial Intelligence (Double Degree) · B.Sc. 2025–2029</p>
+    <div class="metrics">
+      <span class="metric">GPA <b>4.044 / 4.30</b></span>
+      <span class="metric">Top <b>5%</b> in major</span>
+      <span class="metric"><b>CMC 2026</b> Shanghai First Prize</span>
+      <span class="metric"><b>NOI 2024</b> Bronze · WC Silver</span>
+    </div>
+    <div class="chips">
+      <a href="mailto:fireinice@sjtu.edu.cn">✉️ fireinice@sjtu.edu.cn</a>
+      <a href="https://github.com/itheamyvalgulious">GitHub</a>
+      <a href="https://vladilena.pages.dev">Notes</a>
+      <a href="cv/beneficial-ai-research-engineer.pdf">CV (EN)</a>
+    </div>
+  </div>
+
+  <section id="about">
+    <h2 class="sec">About</h2>
+    <div class="card">
+      <p style="margin:0">Second-year undergraduate in Mathematics (Strong Foundation Program) + AI double degree, GPA 4.044/4.30, top 5% of major. I work on AI systems and games: from GRPO convergence theory and neural-operator-accelerated CFD, to Godot games and generative art / agent pipelines. NOI 2024 bronze medalist and winter camp silver medalist; first prize (Mathematics A) in the 18th Chinese Mathematics Competitions, Shanghai Region.</p>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2 class="sec">Selected Projects</h2>
+    <p class="sub">Representative work by direction; more repositories on GitHub.</p>
+    <div class="cards">
+      <div class="card">
+        <h3>GRPO Convergence Dynamics</h3>
+        <div class="meta">Independent theory · 2026</div>
+        <p>Proved that GRPO's per-prompt normalization can make the update direction more than 90° away from the true gradient, with exact rational counterexamples, boundary dynamics, convergence rates and a safe-cone criterion; validated on Qwen models.</p>
+        <div class="tags"><span class="tag o">RL Theory</span><span class="tag">PyTorch</span><span class="tag">Math</span></div>
+        <a class="more" href="https://github.com/itheamyvalgulious/grpo-convergence-dynamics">code →</a>
+      </div>
+      <div class="card">
+        <h3>How Much of the World Can You Turn Your Back On (TURN)</h3>
+        <div class="meta">Godot 4 cyberpunk first-person melee game · team of 6 · 2026</div>
+        <p>Gaze-driven perfect blocking + physically simulated sword clashes + 120-tick/2s deterministic combat lookahead; 10 levels, 6 enemy types; p50 latency 54ms→18ms; shipped on four platforms.</p>
+        <div class="tags"><span class="tag o">Game Dev</span><span class="tag">Godot</span><span class="tag">Shaders</span></div>
+        <a class="more" href="https://github.com/itheamyvalgulious/HowMuchOfTheWorldCanYouTurnYourBackOn">repo →</a>
+      </div>
+      <div class="card">
+        <h3>SJTU-Skipper</h3>
+        <div class="meta">Multi-agent classroom notes · team of 6 · 2026</div>
+        <p>Plugin-based multimodal agent system: STT/VLM/multi-role LLM orchestration, concurrent scheduling with atomic commits, selection Q&amp;A and the NoteBench evaluation.</p>
+        <div class="tags"><span class="tag">AI Agents</span><span class="tag">FastAPI</span><span class="tag">Vue3</span></div>
+        <a class="more" href="https://github.com/itheamyvalgulious/SJTU-Skipper">repo →</a>
+      </div>
+      <div class="card">
+        <h3>gomoku-rl</h3>
+        <div class="meta">RL training pipeline · 2026</div>
+        <p>Supervised cold start → Gumbel AlphaZero self-play → DAgger → paired GRPO; curriculum mean 0.8848 (+15.05pp), including fp16-NaN debugging and statistical evaluation.</p>
+        <div class="tags"><span class="tag o">Reinforcement Learning</span><span class="tag">AlphaZero</span><span class="tag">GRPO</span></div>
+        <a class="more" href="https://github.com/itheamyvalgulious/gomoku-rl">code →</a>
+      </div>
+      <div class="card">
+        <h3>artist2d</h3>
+        <div class="meta">AI pixel-art asset pipeline · 2026</div>
+        <p>3D puppet ground truth → full-sheet repaint → deterministic pixel post-processing; delivered 788 PNGs, 5-action×8-frame characters, 25 tiles and full-ship scenes; fully checked by an independent multimodal agent.</p>
+        <div class="tags"><span class="tag">Generative Pipeline</span><span class="tag">Technical Art</span><span class="tag">Godot</span></div>
+        <a class="more" href="https://github.com/itheamyvalgulious/artist2d">repo →</a>
+      </div>
+      <div class="card">
+        <h3>ImageRepair</h3>
+        <div class="meta">Generative vision post-training benchmark · 2026</div>
+        <p>Unified CelebA-HQ face restoration benchmark: 3 backbones × 3 paradigms (training-free scaling / Flow-GRPO post-training / ArcFace-feature GAN), 5 mask types × 5 metrics.</p>
+        <div class="tags"><span class="tag">Diffusion</span><span class="tag">Flow-GRPO</span><span class="tag">Benchmark</span></div>
+        <a class="more" href="https://github.com/itheamyvalgulious/ImageRepair">code →</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="honors">
+    <h2 class="sec">Honors</h2>
+    <div class="honors">
+      <div class="row"><div class="year">2026</div><div class="txt"><b>First Prize, 18th Chinese Mathematics Competitions (CMC 2026), Shanghai Region</b> (Mathematics A; Certificate No. CMS (Hu) 2026C00034)</div></div>
+      <div class="row"><div class="year">2024</div><div class="txt">NOI 2024 (National Olympiad in Informatics) <b>Bronze Medal</b>; NOI 2024 Winter Camp <b>Silver Medal</b></div></div>
+      <div class="row"><div class="year">2023</div><div class="txt">CSP-J/S 2023 Advanced Division <b>First Class</b> (400 pts, national rank 1); NOIP 2023 Shandong <b>First Prize</b></div></div>
+      <div class="row"><div class="year">2021</div><div class="txt">ICPC Asia Regional (Jinan Site), 46th place</div></div>
+      <div class="row"><div class="year">2026</div><div class="txt">SJTU Mathematical Modeling Contest <b>Second Prize</b>; RoboMaster 2026 Regional &amp; National participation (core developer of the anti-missile module)</div></div>
+    </div>
+  </section>
+
+  <section id="skills">
+    <h2 class="sec">Skills</h2>
+    <div class="skills">
+      <span class="skill">Python</span><span class="skill">C++</span><span class="skill">TypeScript</span>
+      <span class="skill">PyTorch</span><span class="skill">RL / GRPO / AlphaZero</span>
+      <span class="skill">LLM Agents</span><span class="skill">Neural Operators</span>
+      <span class="skill">Godot / GDScript / GLSL</span><span class="skill">FastAPI</span><span class="skill">Linux</span>
+    </div>
+  </section>
+
+  <section id="cvs">
+    <h2 class="sec">Tailored CVs</h2>
+    <p class="sub">Position-specific, one-page PDFs.</p>
+    <div class="cvs">
+      <div class="cv"><span><span class="t">NetEase · AI Game Content &amp; Gameplay</span><br><span class="s">中文 · 1 page</span></span><a class="dl" href="cv/netease-ai-game-content.pdf">Download</a></div>
+      <div class="cv"><span><span class="t">Minghong · Quantitative Research Intern</span><br><span class="s">中文 · 1 page</span></span><a class="dl" href="cv/minghong-quant-research.pdf">Download</a></div>
+      <div class="cv"><span><span class="t">Flexiv · Whole-Body RL Control</span><br><span class="s">中文 · 1 page</span></span><a class="dl" href="cv/flexiv-rl-control.pdf">Download</a></div>
+      <div class="cv"><span><span class="t">ByteDance Seed · LLM RL</span><br><span class="s">中文 · 1 page</span></span><a class="dl" href="cv/bytedance-seed-llm-rl.pdf">Download</a></div>
+      <div class="cv"><span><span class="t">TapTap · AI Game Development</span><br><span class="s">中文 · 1 page</span></span><a class="dl" href="cv/taptap-ai-game-dev.pdf">Download</a></div>
+      <div class="cv"><span><span class="t">Beneficial AI Foundation · Research Engineer</span><br><span class="s">English · 1 page</span></span><a class="dl" href="cv/beneficial-ai-research-engineer.pdf">Download</a></div>
+    </div>
+  </section>
+
+  <footer>© 2026 Dewei Kong 孔德玮 · <a href="https://github.com/itheamyvalgulious">github.com/itheamyvalgulious</a> · <a href="index.html">中文版</a></footer>
+</div>
+</body>
+</html>
